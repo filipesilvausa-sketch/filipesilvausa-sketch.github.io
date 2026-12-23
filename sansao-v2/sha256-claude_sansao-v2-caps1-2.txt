@@ -1,0 +1,12 @@
+3282fb5f8a13dc28c47e9fd25af1d3e7b94c37d922e43bf0fcd5043213e3000a  sansao-v2/cap1-promessa/filme.mp4
+a967dca623491790a256a524377c1aad30d4912de07924dac497e5f1ae7d1b08  sansao-v2/cap1-promessa/reel.mp4
+76bfd4e468251314078276bfd4ed53bb68410878adc3dcf69fb6ffb37628a881  sansao-v2/cap1-promessa/partes/parte-01.mp4
+dfa16aa744050cc8dcf18c24208dda8932d993d13c47b713d9b14b0a8e56740b  sansao-v2/cap1-promessa/partes/parte-02.mp4
+fc54a236414e8fe8a3008b12d0cdafca1fbac09494a8ce0c799716b2840c599e  sansao-v2/cap1-promessa/partes/parte-03.mp4
+f4fab88724dcd0c01075debf7cc06dad3e0c6ece94d9b7284703c4f367c76527  sansao-v2/cap1-promessa/partes/parte-04.mp4
+b143b13d8d355f28dd67dd7f34d82d01f39aa3f1b6447c55a4726d5a0e50b923  sansao-v2/cap2-oracao-manoa/filme.mp4
+909be8a8908b67fe8f1b4340d0c1de65ddb88ba4e299beaa0d9dd65ab4ac92ca  sansao-v2/cap2-oracao-manoa/reel.mp4
+9cc072a7c3dea2ba5eb1d62af9d0108b4146490fd2da281362d375fc9ba9f013  sansao-v2/cap2-oracao-manoa/partes/parte-01.mp4
+77107064f90e472693272dcf07e84645ff290864f4aedbafe1ba2559037df841  sansao-v2/cap2-oracao-manoa/partes/parte-02.mp4
+36820d9fc92f66c95396cc2aa14b3482c882f358b23ead40b535d2e5822dd9f9  sansao-v2/cap2-oracao-manoa/partes/parte-03.mp4
+28855718734fc14c7b068392b00e3ce5f3ea54e9ae4f42571e68cc236102770a  sansao-v2/cap2-oracao-manoa/partes/parte-04.mp4
