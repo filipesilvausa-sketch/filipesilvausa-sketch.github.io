@@ -1,0 +1,13 @@
+64dea81923a7c63f2a9a9f303981688be05f772ac5c9d438d2c8e9f0d4ecb0f4  sansao-v2/cap3-chama-altar/filme.mp4
+07116b07758cddd9b1e77f29c42dd368d133a32871dd7f27af18acdd04d02899  sansao-v2/cap3-chama-altar/reel.mp4
+70479aba868f0a762c0c03aa7226fb2814e6af8edaa99e8538310e8c3f0b1e7c  sansao-v2/cap3-chama-altar/partes/parte-01.mp4
+2138dbc34b8a76d37539396e252cae87bafba9bdac7382725ce8c6bda20fa659  sansao-v2/cap3-chama-altar/partes/parte-02.mp4
+bdee16f335d0c01b5fe639dfe91b120c5f77e832f202d80009d49b821116ea94  sansao-v2/cap3-chama-altar/partes/parte-03.mp4
+f2bcf277bf72d219288742a699c0c56978dccea6060ec09c5beb77adaf457cdb  sansao-v2/cap3-chama-altar/partes/parte-04.mp4
+fcd2adab06f93895f5550fbf98c0ab50e9ec62e4f57133256a5bc20e72c124c9  sansao-v2/cap4-zora-timna/filme.mp4
+7618d7b595c6cf85a127e9c76c32c188804099d5ec52840904b9c265c6532025  sansao-v2/cap4-zora-timna/reel.mp4
+924060c88fa5577829a307b9cdda667ba32f8553c4f047e4d42d321a50a6a515  sansao-v2/cap4-zora-timna/partes/parte-01.mp4
+25c5a81f4b6f008e2cf89d13de9f7ddacc42b95657ac1b9493d5d44ddc08d47e  sansao-v2/cap4-zora-timna/partes/parte-02.mp4
+db43a843fe7d8b69bdce04b87cbf57613b42711c38eeb8ba01cc0b7af9ccfd39  sansao-v2/cap4-zora-timna/partes/parte-03.mp4
+1b37b80d488b1ff80fbfc911cca8799a4aebeb5d3d738815e829c581a6fdad21  sansao-v2/cap4-zora-timna/partes/parte-04.mp4
+bf3c3ff5b0d0720d590dfe71a23b79b2b9fed257d7e31434aa80272a88a2fbbf  sansao-v2/chamada/chamada-30s.mp4
